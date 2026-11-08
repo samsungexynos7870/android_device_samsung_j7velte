@@ -51,6 +51,9 @@ AB_OTA_UPDATER := false
 ## USB
 $(call soong_config_set,samsungUsbGadgetVars,gadget_name,13600000.dwc3)
 
+# Sepolicy
+BOARD_SEPOLICY_DIRS := $(DEVICE_PATH)/sepolicy
+
 # Wifi
 BOARD_WLAN_DEVICE                := bcmdhd
 WPA_SUPPLICANT_VERSION           := VER_0_8_X
