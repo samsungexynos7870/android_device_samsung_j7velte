@@ -29,7 +29,18 @@ $(call inherit-product, vendor/aosp/common.mk)
 PRODUCT_DEVICE := j7velte
 PRODUCT_NAME := aosp_j7velte
 PRODUCT_BRAND := samsung
+PRODUCT_MODEL := SM-J701F
 PRODUCT_MANUFACTURER := samsung
+
+BUILD_FINGERPRINT := "samsung/j7veltedx/j7velte:9/PPR1.180610.011/J701FDDU8CTA3:user/release-keys"
+
+PRODUCT_BUILD_PROP_OVERRIDES += \
+    DeviceProduct=j7veltedx \
+    BuildDesc="j7veltedx-user 9 PPR1.180610.011 J701FDDU8CTA3 release-keys"
+
+PRODUCT_PROPERTY_OVERRIDES += \
+    ro.build.PDA=J701FDDU8CTA3 \
+    ro.build.fingerprint=samsung/j7veltedx/j7velte:9/PPR1.180610.011/J701FDDU8CTA3:user/release-keys
 
 TARGET_VENDOR := samsung
 
