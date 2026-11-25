@@ -100,3 +100,6 @@ PRODUCT_PACKAGES += \
 $(call inherit-product, device/samsung/universal7870-common/device-common.mk)
 
 $(call inherit-product-if-exists, vendor/samsung/j7velte/j7velte-vendor.mk)
+
+# Local touch AIDL
+PRODUCT_PACKAGES += vendor.lineage.touch-service.j7velte
