@@ -14,9 +14,9 @@
 # limitations under the License.
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/aosp_j7velte.mk
+    $(LOCAL_DIR)/lineage_j7velte.mk
 
 COMMON_LUNCH_CHOICES := \
-    aosp_j7velte-user \
-    aosp_j7velte-userdebug \
-    aosp_j7velte-eng
+    lineage_j7velte-user \
+    lineage_j7velte-userdebug \
+    lineage_j7velte-eng

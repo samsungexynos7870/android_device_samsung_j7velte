@@ -68,6 +68,10 @@ PRODUCT_PACKAGES += \
     mobicore.rc \
     wifi_device.rc
 
+# Shims
+PRODUCT_PACKAGES += \
+    libbauthtzcommon_shim
+
 # Wifi
 PRODUCT_PACKAGES += \
     android.hardware.wifi-service \

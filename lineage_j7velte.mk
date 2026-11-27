@@ -22,12 +22,12 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
 # Inherit from j7velte device
 $(call inherit-product, device/samsung/j7velte/device.mk)
 
-# Inherit some common Aosp stuff.
-$(call inherit-product, vendor/aosp/common.mk)
+# Inherit some common Lineage stuff.
+$(call inherit-product, vendor/lineage/config/common_full_phone.mk)
 
 # Device identifier. This must come after all inclusions
 PRODUCT_DEVICE := j7velte
-PRODUCT_NAME := aosp_j7velte
+PRODUCT_NAME := lineage_j7velte
 PRODUCT_BRAND := samsung
 PRODUCT_MODEL := SM-J701F
 PRODUCT_MANUFACTURER := samsung
@@ -53,7 +53,7 @@ TARGET_GAPPS_ARCH := arm64
 # LineageOS servers. The stock Updater prefers the lineage.updater.uri
 # property over its built-in updater_server_url resource and replaces
 # {device} with ro.lineage.device, so it fetches:
-#   https://raw.githubusercontent.com/Exynos7870-labs/lineage_release/22.2/j5y17lte.json
+#   https://raw.githubusercontent.com/Exynos7870-labs/lineage_release/22.2/j7velte.json
 # The JSON (Updater v1 format) points at the OTA zip hosted in the
 # GitHub Releases of the same repository. OTA only works between
 # builds signed with the same (Exynos7870-labs) keys.
